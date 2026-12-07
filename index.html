@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Application Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Job Application Tracker</h1>
+<div class="tools">
+  <button type="button" id="theme">Dark mode</button>
+  <button type="button" id="export">Download CSV</button>
+</div>
+
+<form id="form">
+  <input id="company" placeholder="Company name" required>
+  <input id="role" placeholder="Job role" required>
+  <label>Interview date <input id="interview" type="date"></label>
+  <input id="notes" placeholder="Notes (HR name, package, link)">
+  <button id="submit">Add</button>
+</form>
+
+<div class="stats" id="stats"></div>
+
+<div id="chart"></div>
+
+<div class="tools">
+  <input id="search" placeholder="Search company or role">
+  <select id="filter"><option>All</option></select>
+  <select id="sort"><option value="new">Newest first</option><option value="name">Company A-Z</option></select>
+</div>
+
+<div id="list"></div>
+<p><small>Made by Chanda Kumari</small></p>
+
+<script src="script.js"></script>
+</body>
+</html>
